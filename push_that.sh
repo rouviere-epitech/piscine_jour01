@@ -5,4 +5,4 @@ if [ -z "$1" ]; then
 fi
 git add .
 git commit -m "$1"
-git add
+git push
